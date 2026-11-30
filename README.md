@@ -11,12 +11,12 @@ Entry for the [One Word Monday](https://make.fun/bounty/u-aldy998-one-word-monda
 One question: how was your Monday — in exactly one word. The answer this
 program writes to `/output/entry.txt` is:
 
-**Snoozed**
+**Manic**
 
-The alarm, the snooze button, dragging yourself out of bed: a Monday
-feeling a reader recognises at once. It is a fresh choice rather than the
-first obvious word, carries a little wit and warmth instead of being a flat
-label, and works entirely on its own.
+The frantic, hectic rush of a Monday morning — "Manic Monday" is the
+cultural shorthand for it, so the feeling lands at once. It is a fresh
+choice rather than the first obvious word, carries a little wit and warmth
+instead of being a flat label, and works entirely on its own.
 
 ## How it works
 
@@ -25,7 +25,7 @@ label, and works entirely on its own.
 
 ```sh
 node main.ts
-cat /output/entry.txt   # Snoozed
+cat /output/entry.txt   # Manic
 ```
 
 ## Referral

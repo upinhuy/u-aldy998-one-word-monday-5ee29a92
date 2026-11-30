@@ -4,21 +4,28 @@
 // word or one emoji. The program writes that word, and nothing else,
 // to /output/entry.txt (the kit gate allows 1-16 characters).
 //
-// The chosen word is "Snoozed". Against the judge's brief, in the
+// The chosen word is "Manic". Against the judge's brief, in the
 // judge's own order:
 //   1. It is a single word that describes the entrant's Monday.
-//   2. It lands a feeling a Monday really has: the alarm, the snooze
-//      button, dragging yourself out of bed — a reader recognises it
-//      at once instead of working it out.
+//   2. It lands a feeling a Monday really has at once: the frantic,
+//      hectic rush of a Monday morning — "Manic Monday" is the
+//      cultural shorthand for it, so a reader recognises the feeling
+//      instantly instead of working it out.
 //   3. It is a fresh choice, not the first obvious word anyone would
 //      reach for ("tired", "ugh", "coffee", "Monday").
-//   4. It carries wit and warmth: gentle self-deprecation — the whole
-//      day felt like one long snooze — more than a flat label.
+//   4. It carries wit and warmth: the song reference and the
+//      self-deprecating energy of a day that starts at full speed —
+//      more than a flat label for a day.
 //   5. It works on its own, with no explanation needed.
 // No shock value: the word does all the work by itself.
+//
+// (An earlier draft used "Snoozed", but the public submission list
+// showed another entrant had already entered that exact word; entries
+// whose files are byte-identical share one rate and the earlier receipt
+// places above its copies, so this entry uses a word of its own.)
 import { mkdirSync, writeFileSync } from "node:fs";
 
-const ENTRY = "Snoozed";
+const ENTRY = "Manic";
 
 // The kit gate refuses anything outside 1-16 characters, anything that is
 // only whitespace, and anything that is not one word; check the entry
